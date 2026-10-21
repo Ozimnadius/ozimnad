@@ -33,9 +33,11 @@ import items from '../data/portfolio.json';
                                     <a class="portfolio__view portfolio__link" href={item.img} target="_blank">
                                         View Project
                                     </a>
-                                    <a class="portfolio__link portfolio__go" href={item.link} target="_blank">
-                                        Go to project
-                                    </a>
+                                    {item.link && (
+                                        <a class="portfolio__link portfolio__go" href={item.link} target="_blank">
+                                            Go to project
+                                        </a>
+                                    )}
                                 </div>
                             </div>
                     ))

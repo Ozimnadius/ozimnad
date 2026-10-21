@@ -1,6 +1,144 @@
 {
   "list": [
     {
+      "type": "corp",
+      "img": "images/portfolio/galamedica/img.webp",
+      "thumb": "images/portfolio/galamedica/thumb.webp",
+      "link": "https://galamedica.ru/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/lasik/img.webp",
+      "thumb": "images/portfolio/lasik/thumb.webp",
+      "link": "https://lasik.ru/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/medvedev/img.webp",
+      "thumb": "images/portfolio/medvedev/thumb.webp",
+      "link": "https://medvedev.ru/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/santa-med/img.webp",
+      "thumb": "images/portfolio/santa-med/thumb.webp",
+      "link": "https://santa-med.ru/"
+    },
+    {
+      "type": "shop",
+      "img": "images/portfolio/mistercrab/img.webp",
+      "thumb": "images/portfolio/mistercrab/thumb.webp",
+      "link": "https://mistercrab.ru/"
+    },
+    {
+      "type": "shop",
+      "img": "images/portfolio/podval/img.webp",
+      "thumb": "images/portfolio/podval/thumb.webp",
+      "link": "https://podval.su/"
+    },
+    {
+      "type": "shop",
+      "img": "images/portfolio/santeh-full/img.webp",
+      "thumb": "images/portfolio/santeh-full/thumb.webp",
+      "link": "https://santeh-full.ru/"
+    },
+    {
+      "type": "shop",
+      "img": "images/portfolio/zagalia/img.webp",
+      "thumb": "images/portfolio/zagalia/thumb.webp",
+      "link": "https://zagalia.ru/"
+    },
+    {
+      "type": "shop",
+      "img": "images/portfolio/gardentools/img.webp",
+      "thumb": "images/portfolio/gardentools/thumb.webp",
+      "link": "https://gardentools.ru/"
+    },
+    {
+      "type": "shop",
+      "img": "images/portfolio/sleep-point/img.webp",
+      "thumb": "images/portfolio/sleep-point/thumb.webp",
+      "link": "https://sleep-point.ru/"
+    },
+    {
+      "type": "shop",
+      "img": "images/portfolio/spaziodecor/img.webp",
+      "thumb": "images/portfolio/spaziodecor/thumb.webp",
+      "link": "https://spaziodecor.ru/"
+    },
+    {
+      "type": "shop",
+      "img": "images/portfolio/zhalyuzi-sunray/img.webp",
+      "thumb": "images/portfolio/zhalyuzi-sunray/thumb.webp",
+      "link": "https://zhalyuzi-sunray.ru/"
+    },
+    {
+      "type": "shop",
+      "img": "images/portfolio/mellowcookies/img.webp",
+      "thumb": "images/portfolio/mellowcookies/thumb.webp",
+      "link": "https://mellowcookies.ru/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/rolapp/img.webp",
+      "thumb": "images/portfolio/rolapp/thumb.webp",
+      "link": "https://rolapp.ru/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/letty-official/img.webp",
+      "thumb": "images/portfolio/letty-official/thumb.webp",
+      "link": "https://letty-official.com/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/doctorpromo/img.webp",
+      "thumb": "images/portfolio/doctorpromo/thumb.webp",
+      "link": "https://doctorpromo.ru/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/lkseti/img.webp",
+      "thumb": "images/portfolio/lkseti/thumb.webp",
+      "link": "https://lkseti.ru/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/mirdoma-sk/img.webp",
+      "thumb": "images/portfolio/mirdoma-sk/thumb.webp",
+      "link": "https://mirdoma-sk.ru/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/mzo-logistics/img.webp",
+      "thumb": "images/portfolio/mzo-logistics/thumb.webp",
+      "link": "https://mzo-logistics.ru/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/onyx-systems/img.webp",
+      "thumb": "images/portfolio/onyx-systems/thumb.webp",
+      "link": "https://onyx-systems.ru/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/sevco-wms/img.webp",
+      "thumb": "images/portfolio/sevco-wms/thumb.webp",
+      "link": "https://sevco-wms.ru/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/shimp/img.webp",
+      "thumb": "images/portfolio/shimp/thumb.webp",
+      "link": "https://shimp.ru/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/starexservice/img.webp",
+      "thumb": "images/portfolio/starexservice/thumb.webp",
+      "link": "https://starexservice.ru/"
+    },
+    {
       "type": "land",
       "img": "images/portfolio/tvoyotaxi/img.webp",
       "thumb": "images/portfolio/tvoyotaxi/thumb.webp",
@@ -10,13 +148,13 @@
       "type": "corp",
       "img": "images/portfolio/goroddorog/thumb.webp",
       "thumb": "images/portfolio/goroddorog/thumb.webp",
-      "link": "https://github.com/Ozimnadius/gorod-dorog-redesign"
+      "link": ""
     },
     {
       "type": "shop",
       "img": "images/portfolio/mongolcashmere/img.webp",
       "thumb": "images/portfolio/mongolcashmere/thumb.webp",
-      "link": "https://mongolcashmere.ru/"
+      "link": ""
     },
     {
       "type": "corp",
@@ -40,25 +178,25 @@
       "type": "corp",
       "img": "images/portfolio/mcu.expert/img.webp",
       "thumb": "images/portfolio/mcu.expert/thumb.webp",
-      "link": "https://github.com/Ozimnadius/mcu.expert"
+      "link": "https://mcu.expert/"
     },
     {
       "type": "corp",
       "img": "images/portfolio/tng-msk/img.webp",
       "thumb": "images/portfolio/tng-msk/thumb.webp",
-      "link": "https://github.com/Ozimnadius/tng-msk"
+      "link": "https://tng-msk.ru/"
     },
     {
       "type": "other",
       "img": "images/portfolio/ritual-religion/img.webp",
       "thumb": "images/portfolio/ritual-religion/thumb.webp",
-      "link": "http://ritual-religion.ru/"
+      "link": ""
     },
     {
       "type": "land",
       "img": "images/portfolio/kristallstore-landing/img.jpg",
       "thumb": "images/portfolio/kristallstore-landing/thumb.jpg",
-      "link": "https://kristallstore.ru/resheniya-pod-klyuch/"
+      "link": ""
     },
     {
       "type": "corp",
@@ -76,7 +214,7 @@
       "type": "other",
       "img": "images/portfolio/mcalc/img.jpg",
       "thumb": "images/portfolio/mcalc/thumb.jpg",
-      "link": "https://matratex.net/kalkulyator-matrasov/"
+      "link": ""
     },
     {
       "type": "corp",
@@ -106,13 +244,13 @@
       "type": "land",
       "img": "images/portfolio/suntelpro/img.jpg",
       "thumb": "images/portfolio/suntelpro/thumb.jpg",
-      "link": "https://suntelpro.ru/"
+      "link": ""
     },
     {
       "type": "other",
       "img": "images/portfolio/v-bekon/img.jpg",
       "thumb": "images/portfolio/v-bekon/thumb.jpg",
-      "link": "https://github.com/Ozimnadius/v-bekon"
+      "link": "https://v-bekon.ru/"
     },
     {
       "type": "corp",
@@ -124,7 +262,7 @@
       "type": "corp",
       "img": "images/portfolio/npprdt/img.png",
       "thumb": "images/portfolio/npprdt/thumb.png",
-      "link": "http://npprdt.ru/"
+      "link": ""
     },
     {
       "type": "shop",
@@ -142,13 +280,13 @@
       "type": "corp",
       "img": "images/portfolio/grivko/img.jpg",
       "thumb": "images/portfolio/grivko/thumb.jpg",
-      "link": "http://user1177.teh-webcomp.ru/"
+      "link": ""
     },
     {
       "type": "other",
       "img": "images/portfolio/primem-calc/img.jpg",
       "thumb": "images/portfolio/primem-calc/thumb.jpg",
-      "link": "https://www.primem.ru/calc/"
+      "link": ""
     },
     {
       "type": "corp",
@@ -172,7 +310,7 @@
       "type": "land",
       "img": "images/portfolio/angelovcapital/img.jpg",
       "thumb": "images/portfolio/angelovcapital/thumb.jpg",
-      "link": "https://angelovcapital.ru/"
+      "link": ""
     },
     {
       "type": "other",
@@ -184,19 +322,19 @@
       "type": "shop",
       "img": "images/portfolio/olato/img.jpg",
       "thumb": "images/portfolio/olato/thumb.jpg",
-      "link": "http://user710.teh-webcomp.ru/"
+      "link": "https://olato.ru/"
     },
     {
       "type": "shop",
       "img": "images/portfolio/maxirolls/img.jpg",
       "thumb": "images/portfolio/maxirolls/thumb.jpg",
-      "link": "https://maxi-rolls.ru/"
+      "link": ""
     },
     {
       "type": "land",
       "img": "images/portfolio/mrcable/img.jpg",
       "thumb": "images/portfolio/mrcable/thumb.jpg",
-      "link": "https://github.com/Ozimnadius/mrcable.io"
+      "link": "https://mrcable.ru/"
     },
     {
       "type": "land",
@@ -214,7 +352,7 @@
       "type": "corp",
       "img": "images/portfolio/lingua-planet/img.jpg",
       "thumb": "images/portfolio/lingua-planet/thumb.jpg",
-      "link": "https://github.com/Ozimnadius/lingua-planet"
+      "link": "https://lingua-planet.ru/"
     },
     {
       "type": "corp",
@@ -232,13 +370,13 @@
       "type": "land",
       "img": "images/portfolio/dr-bekoev/img.jpg",
       "thumb": "images/portfolio/dr-bekoev/thumb.jpg",
-      "link": "https://dr-bekoev.ru/"
+      "link": ""
     },
     {
       "type": "corp",
       "img": "images/portfolio/doka-saun/img.jpg",
       "thumb": "images/portfolio/doka-saun/thumb.jpg",
-      "link": "https://www.doka-saun.ru/"
+      "link": ""
     },
     {
       "type": "corp",
@@ -256,7 +394,7 @@
       "type": "shop",
       "img": "images/portfolio/wowbyket/img.jpg",
       "thumb": "images/portfolio/wowbyket/thumb.jpg",
-      "link": "http://wowbyket.ru/"
+      "link": ""
     },
     {
       "type": "corp",
@@ -268,19 +406,19 @@
       "type": "shop",
       "img": "images/portfolio/qwertysh/img.jpg",
       "thumb": "images/portfolio/qwertysh/thumb.jpg",
-      "link": "https://qwertysh.ru/"
+      "link": ""
     },
     {
       "type": "other",
       "img": "images/portfolio/medklinik24/img.jpg",
       "thumb": "images/portfolio/medklinik24/thumb.jpg",
-      "link": "http://gm5.medklinik24.ru/"
+      "link": ""
     },
     {
       "type": "shop",
       "img": "images/portfolio/inthestore/img.jpg",
       "thumb": "images/portfolio/inthestore/thumb.jpg",
-      "link": "https://inthestore.ru/"
+      "link": ""
     },
     {
       "type": "shop",
@@ -310,7 +448,7 @@
       "type": "other",
       "img": "images/portfolio/ctm.yam/img.jpg",
       "thumb": "images/portfolio/ctm.yam/thumb.jpg",
-      "link": "http://ctm.yam.ru/"
+      "link": ""
     },
     {
       "type": "corp",
@@ -340,7 +478,7 @@
       "type": "land",
       "img": "images/portfolio/pointbreak/img.jpg",
       "thumb": "images/portfolio/pointbreak/thumb.jpg",
-      "link": "http://pointbreak.moscow/"
+      "link": ""
     },
     {
       "type": "shop",
@@ -394,7 +532,7 @@
       "type": "corp",
       "img": "images/portfolio/farmaonko/img.jpg",
       "thumb": "images/portfolio/farmaonko/thumb.jpg",
-      "link": "http://farmaonko.ru/"
+      "link": ""
     },
     {
       "type": "corp",
@@ -406,13 +544,13 @@
       "type": "shop",
       "img": "images/portfolio/pirogi-minas/img.jpg",
       "thumb": "images/portfolio/pirogi-minas/thumb.jpg",
-      "link": "https://pirogi-minas.ru/"
+      "link": ""
     },
     {
       "type": "corp",
       "img": "images/portfolio/aerolaw/img.jpg",
       "thumb": "images/portfolio/aerolaw/thumb.jpg",
-      "link": "http://aerolaw.ru/"
+      "link": ""
     },
     {
       "type": "shop",
@@ -430,13 +568,13 @@
       "type": "corp",
       "img": "images/portfolio/aurelius/img.jpg",
       "thumb": "images/portfolio/aurelius/thumb.jpg",
-      "link": "http://aurelius.com.co/"
+      "link": ""
     },
     {
       "type": "shop",
       "img": "images/portfolio/eng-santehnika/img.jpg",
       "thumb": "images/portfolio/eng-santehnika/thumb.jpg",
-      "link": "http://eng-santehnika.ru/"
+      "link": ""
     },
     {
       "type": "corp",
@@ -448,7 +586,7 @@
       "type": "corp",
       "img": "images/portfolio/metallvam/img.jpg",
       "thumb": "images/portfolio/metallvam/thumb.jpg",
-      "link": "#"
+      "link": ""
     },
     {
       "type": "shop",
@@ -478,19 +616,19 @@
       "type": "shop",
       "img": "images/portfolio/gboxstore/img.jpg",
       "thumb": "images/portfolio/gboxstore/thumb.jpg",
-      "link": "http://gboxstore.ru/"
+      "link": ""
     },
     {
       "type": "shop",
       "img": "images/portfolio/tehinwell/img.jpg",
       "thumb": "images/portfolio/tehinwell/thumb.jpg",
-      "link": "http://tehinwell.ru/"
+      "link": ""
     },
     {
       "type": "shop",
       "img": "images/portfolio/my-twins/img.jpg",
       "thumb": "images/portfolio/my-twins/thumb.jpg",
-      "link": "http://my-twins.ru/"
+      "link": ""
     },
     {
       "type": "shop",
@@ -514,13 +652,13 @@
       "type": "shop",
       "img": "images/portfolio/karofit/img.jpg",
       "thumb": "images/portfolio/karofit/thumb.jpg",
-      "link": "https://karofit.ru/"
+      "link": ""
     },
     {
       "type": "corp",
       "img": "images/portfolio/ritual-gos/img.jpg",
       "thumb": "images/portfolio/ritual-gos/thumb.jpg",
-      "link": "https://ritual-gos.ru/"
+      "link": ""
     },
     {
       "type": "shop",
@@ -544,25 +682,25 @@
       "type": "shop",
       "img": "images/portfolio/rdent/img.jpg",
       "thumb": "images/portfolio/rdent/thumb.jpg",
-      "link": "https://irdent.ru/"
+      "link": ""
     },
     {
       "type": "corp",
       "img": "images/portfolio/ecohimki/img.jpg",
       "thumb": "images/portfolio/ecohimki/thumb.jpg",
-      "link": "http://ecohimki.ru/"
+      "link": ""
     },
     {
       "type": "corp",
       "img": "images/portfolio/urage/img.jpg",
       "thumb": "images/portfolio/urage/thumb.jpg",
-      "link": "http://urage.ru.s65.hhos.ru/"
+      "link": ""
     },
     {
       "type": "shop",
       "img": "images/portfolio/santehtut/img.jpg",
       "thumb": "images/portfolio/santehtut/thumb.jpg",
-      "link": "https://santehtut.ru/"
+      "link": ""
     },
     {
       "type": "land",
