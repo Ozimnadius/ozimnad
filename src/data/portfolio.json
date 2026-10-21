@@ -2,6 +2,48 @@
   "list": [
     {
       "type": "corp",
+      "img": "images/portfolio/v-temnote/img.webp",
+      "thumb": "images/portfolio/v-temnote/thumb.webp",
+      "link": "https://v-temnote.ru/"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/smkis/img.webp",
+      "thumb": "images/portfolio/smkis/thumb.webp",
+      "link": "https://smkis.ru/"
+    },
+    {
+      "type": "shop",
+      "img": "images/portfolio/setap/img.webp",
+      "thumb": "images/portfolio/setap/thumb.webp",
+      "link": "https://github.com/Ozimnadius/setap.io"
+    },
+    {
+      "type": "shop",
+      "img": "images/portfolio/flowers/img.webp",
+      "thumb": "images/portfolio/flowers/thumb.webp",
+      "link": "https://github.com/Ozimnadius/flowers.io"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/medical/img.webp",
+      "thumb": "images/portfolio/medical/thumb.webp",
+      "link": "https://github.com/Ozimnadius/medical.io"
+    },
+    {
+      "type": "corp",
+      "img": "images/portfolio/lotos/img.webp",
+      "thumb": "images/portfolio/lotos/thumb.webp",
+      "link": "https://github.com/Ozimnadius/lotos.io"
+    },
+    {
+      "type": "other",
+      "img": "images/portfolio/cruela/img.webp",
+      "thumb": "images/portfolio/cruela/thumb.webp",
+      "link": "https://github.com/Ozimnadius/cruela"
+    },
+    {
+      "type": "corp",
       "img": "images/portfolio/galamedica/img.webp",
       "thumb": "images/portfolio/galamedica/thumb.webp",
       "link": "https://galamedica.ru/"
@@ -146,9 +188,9 @@
     },
     {
       "type": "corp",
-      "img": "images/portfolio/goroddorog/thumb.webp",
+      "img": "images/portfolio/goroddorog/img.webp",
       "thumb": "images/portfolio/goroddorog/thumb.webp",
-      "link": ""
+      "link": "https://promo.goroddorog-avto.ru/"
     },
     {
       "type": "shop",
@@ -190,7 +232,7 @@
       "type": "other",
       "img": "images/portfolio/ritual-religion/img.webp",
       "thumb": "images/portfolio/ritual-religion/thumb.webp",
-      "link": ""
+      "link": "https://github.com/Ozimnadius/ritual-religion"
     },
     {
       "type": "land",
@@ -244,7 +286,7 @@
       "type": "land",
       "img": "images/portfolio/suntelpro/img.jpg",
       "thumb": "images/portfolio/suntelpro/thumb.jpg",
-      "link": ""
+      "link": "https://github.com/Ozimnadius/suntelpro"
     },
     {
       "type": "other",
@@ -310,7 +352,7 @@
       "type": "land",
       "img": "images/portfolio/angelovcapital/img.jpg",
       "thumb": "images/portfolio/angelovcapital/thumb.jpg",
-      "link": ""
+      "link": "https://github.com/Ozimnadius/angelovcapital"
     },
     {
       "type": "other",
@@ -328,7 +370,7 @@
       "type": "shop",
       "img": "images/portfolio/maxirolls/img.jpg",
       "thumb": "images/portfolio/maxirolls/thumb.jpg",
-      "link": ""
+      "link": "https://github.com/Ozimnadius/maxirolls.io"
     },
     {
       "type": "land",
@@ -478,7 +520,7 @@
       "type": "land",
       "img": "images/portfolio/pointbreak/img.jpg",
       "thumb": "images/portfolio/pointbreak/thumb.jpg",
-      "link": ""
+      "link": "https://ozimnadius.github.io/pointbreak.io/"
     },
     {
       "type": "shop",
@@ -700,7 +742,7 @@
       "type": "shop",
       "img": "images/portfolio/santehtut/img.jpg",
       "thumb": "images/portfolio/santehtut/thumb.jpg",
-      "link": ""
+      "link": "https://santeh-tut.ru/"
     },
     {
       "type": "land",
