@@ -1,6 +1,77 @@
 {
   "meta": {
     "title": "Mike Seregin — PHP & 1C-Bitrix developer",
-    "description": "PHP and 1C-Bitrix websites, custom development, WordPress and API integrations. Around 50 projects in the portfolio."
-  }
+    "description": "PHP and 1C-Bitrix websites, custom development, WordPress and API integrations. Around 50 Bitrix projects in the portfolio."
+  },
+  "nav": {
+    "about": "About me",
+    "services": "Skills",
+    "modules": "Modules",
+    "portfolio": "Portfolio",
+    "contact": "Contact"
+  },
+  "hero": {
+    "quote": "Portfolio",
+    "hello": "Hi!",
+    "name": "I am Mike Seregin",
+    "title": "PHP & 1C-Bitrix developer",
+    "text": "Websites, custom development, WordPress and API integrations. Pixel-accurate front-end from Figma designs, too.",
+    "cta": "Message me",
+    "ctaHref": "https://t.me/ozimnadius"
+  },
+  "about": {
+    "sub": "Know about me",
+    "title": "About me",
+    "lead": "I have been building websites since 2017 and working with 1C-Bitrix since 2020: around 50 Bitrix websites, including clinics, online stores and corporate sites.",
+    "items": [
+      "I started with front-end, so Figma designs become clean, responsive code.",
+      "I write my own Bitrix modules and tools that speed up work on websites.",
+      "I used to drive subway trains and write 1C code — then I found the web and stayed."
+    ],
+    "cta": "Write to me",
+    "ctaHref": "mailto:ozimnad.claude@gmail.com"
+  },
+  "skills": {
+    "sub": "What I do best",
+    "title": "Skills",
+    "desc": "Building and maintaining PHP websites — from front-end to integrations",
+    "items": [
+      { "name": "1C-Bitrix", "desc": "Turnkey Bitrix websites, custom components and templates, ready-made solutions configured without breaking updates." },
+      { "name": "PHP & integrations", "desc": "Custom modules, event handlers and agents, data exchange with CRMs, payment, delivery and other services via API." },
+      { "name": "Front-end", "desc": "Figma, BEM, SCSS, vanilla JavaScript. Responsive layouts integrated into Bitrix or WordPress." },
+      { "name": "Support & speed", "desc": "PHP and core upgrades, migration to a new host, performance tuning and bug fixing." }
+    ],
+    "text": "I work carefully: a backup before any change, price and deadline agreed upfront, a short report after delivery."
+  },
+  "modules": {
+    "sub": "Open source",
+    "title": "Modules & tools"
+  },
+  "portfolio": {
+    "sub": "My Featured Work",
+    "title": "Portfolio",
+    "filterTitle": "Filters:",
+    "filters": { "all": "All", "shop": "E-shop", "corp": "Corporate", "land": "Landing", "other": "Other" },
+    "view": "View Project",
+    "go": "Go to project"
+  },
+  "feed": {
+    "title": "get in touch",
+    "desc": "Have a task or a question? Write to me — I reply quickly."
+  },
+  "contacts": {
+    "small": "Contact information",
+    "big": "get in touch",
+    "addr": "Earth, Solar System,<br>Milky Way Galaxy",
+    "phone": "",
+    "phoneHref": "",
+    "email": "ozimnad.claude@gmail.com"
+  },
+  "banner": {
+    "title": "I DO GREAT WORK. EVERY DAY.",
+    "sub": "Websites that work and are easy to edit.",
+    "cta": "Hire Me",
+    "ctaHref": "https://t.me/ozimnadius"
+  },
+  "footer": "© Mike Seregin, 2017–2026"
 }

@@ -25,6 +25,18 @@ if (html.ru && html.en) {
     for (const lang of ['ru', 'en']) {
         expect(!/(src|href)="images\//.test(html[lang]), `${lang}: относительный путь images/`);
     }
+
+    // Задача 2: тексты и контакты
+    expect(has('ru', 'Разработчик 1С-Битрикс'), 'RU: нет «Разработчик 1С-Битрикс»');
+    expect(/PHP (&amp;|&) 1C-Bitrix developer/.test(html.en), 'EN: нет «PHP & 1C-Bitrix developer»');
+    for (const lang of ['ru', 'en']) {
+        expect(!/don(&#39;|')t\s+like\s+backend/i.test(html[lang]), `${lang}: осталась фраза про бэкенд`);
+    }
+    expect(!html.en.includes('+7'), 'EN: есть телефон +7');
+    expect(!/whatsapp/i.test(html.en), 'EN: есть WhatsApp');
+    expect(has('ru', 'kwork.ru/user/mikhail-seregin'), 'RU: нет ссылки на Kwork');
+    expect(has('en', 'ozimnad.claude@gmail.com'), 'EN: нет почты Gmail');
+    expect(has('en', 't.me/ozimnadius'), 'EN: нет Telegram');
 }
 
 if (errors.length) {

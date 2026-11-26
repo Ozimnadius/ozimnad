@@ -1,5 +1,11 @@
 ---
-import items from '../data/socials.json';
+import all from '../data/socials.json';
+import type { Lang } from '../i18n';
+
+interface Props {
+    lang: Lang;
+}
+const items = all.filter((item) => item.langs.includes(Astro.props.lang));
 ---
 {
     items.map((item) => (

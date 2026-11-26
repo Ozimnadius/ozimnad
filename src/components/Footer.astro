@@ -1,4 +1,9 @@
 ---
----
-<footer class="footer"><p class="footer__copy">Copyright By : © Mikle Seregin 2021 - All Right Reserved</p></footer>
+import { t, type Lang } from "../i18n";
 
+interface Props {
+    lang: Lang;
+}
+const d = t(Astro.props.lang);
+---
+<footer class="footer"><p class="footer__copy">{d.footer}</p></footer>

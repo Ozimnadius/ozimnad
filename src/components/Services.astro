@@ -1,78 +1,34 @@
 ---
-import {gsap, TimelineMax} from "gsap";
+import { t, type Lang } from "../i18n";
+
+interface Props {
+    lang: Lang;
+}
+const d = t(Astro.props.lang);
+const icons = ["/images/content/services/1.png", "/images/content/services/html.svg", "/images/content/services/css.svg", "/images/content/services/js.svg"];
 ---
 <div class="services">
     <div class="container">
-        <div class="sub services__sub">What i can do better</div>
-        <h2 class="title services__title">Skills</h2>
+        <div class="sub services__sub">{d.skills.sub}</div>
+        <h2 class="title services__title">{d.skills.title}</h2>
         <div class="services__grid">
             <div class="services__left">
-                <div class="services__desc">Web-development, what your designer came up with will be
-                    100% done
-                </div>
+                <div class="services__desc">{d.skills.desc}</div>
                 <ul class="services__list">
-                    <li class="services__item">
-                        <div class="service">
-                            <div class="service__img">
-                                <img class="service__img-img"
-                                     src="/images/content/services/1.png"
-                                     width="68px" height="68px">
-                            </div>
-                            <div class="service__content">
-                                <div class="service__name">Graphic Design</div>
-                                <div class="service__desc">I'll turn your design into code. I use Figma,
-                                    Photoshop, and Avocode in my work. Need pixel perfect is not a
-                                    problem.
+                    {d.skills.items.map((item, i) => (
+                        <li class="services__item">
+                            <div class="service">
+                                <div class="service__img"><img class="service__img-img" src={icons[i]} width="68px" height="68px" alt=""></div>
+                                <div class="service__content">
+                                    <div class="service__name">{item.name}</div>
+                                    <div class="service__desc">{item.desc}</div>
                                 </div>
                             </div>
-                        </div>
-                    </li>
-                    <li class="services__item">
-                        <div class="service">
-                            <div class="service__img"><img class="service__img-img"
-                                                           src="/images/content/services/html.svg"
-                                                           width="68px" height="68px"></div>
-                            <div class="service__content">
-                                <div class="service__name">HTML</div>
-                                <div class="service__desc">I use BEM, PUG, SVG. You will get a valid and
-                                    semantic code with a clear structure.
-                                </div>
-                            </div>
-                        </div>
-                    </li>
-                    <li class="services__item">
-                        <div class="service">
-                            <div class="service__img"><img class="service__img-img"
-                                                           src="/images/content/services/css.svg"
-                                                           width="68px" height="68px"></div>
-                            <div class="service__content">
-                                <div class="service__name">CSS</div>
-                                <div class="service__desc">I use CSS, CSS. I still prefer to use
-                                    preprocessors, which is faster, more flexible, and expands the range
-                                    of features. I really like to use CSS animation
-                                </div>
-                            </div>
-                        </div>
-                    </li>
-                    <li class="services__item">
-                        <div class="service">
-                            <div class="service__img"><img class="service__img-img"
-                                                           src="/images/content/services/js.svg"
-                                                           width="68px" height="68px"></div>
-                            <div class="service__content">
-                                <div class="service__name">JavaScript</div>
-                                <div class="service__desc">And of course JavaScript. I used to use
-                                    Jquery a lot, but recently I've completely switched to vanilla JS.
-                                </div>
-                            </div>
-                        </div>
-                    </li>
+                        </li>
+                    ))}
                 </ul>
             </div>
-            <div class="services__txt"><p class="services__content">If you want IE support, pass it by.
-                If you want cool, fast and cheap pass by. If you don't know what you want, pass it by. I
-                mostly do front-end development, and I can do backend development, but I don't like
-                backend development.</p></div>
+            <div class="services__txt"><p class="services__content">{d.skills.text}</p></div>
             <div class="services__image">
                 <div class="services__img">
                     <svg version="1.1" x="0" y="0" width="555" height="420" viewbox="0 0 600 600"
