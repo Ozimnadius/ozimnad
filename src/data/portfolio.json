@@ -1,10 +1,30 @@
 {
   "list": [
     {
+      "type": "shop",
+      "img": "/images/portfolio/santekhaqua/img.webp",
+      "thumb": "/images/portfolio/santekhaqua/thumb.webp",
+      "link": "https://santekhaqua.ru/",
+      "featured": true,
+      "title": "Santehaqua",
+      "stack": "1С-Битрикс, Aspro Max",
+      "role": {
+        "ru": "магазин сантехники: вёрстка и интеграция",
+        "en": "plumbing store: front-end and Bitrix integration"
+      }
+    },
+    {
       "type": "corp",
       "img": "/images/portfolio/v-temnote/img.webp",
       "thumb": "/images/portfolio/v-temnote/thumb.webp",
-      "link": "https://v-temnote.ru/"
+      "link": "https://v-temnote.ru/",
+      "featured": true,
+      "title": "В темноте?!",
+      "stack": "1С-Битрикс",
+      "role": {
+        "ru": "ресторан: вёрстка и интеграция",
+        "en": "restaurant: front-end and Bitrix integration"
+      }
     },
     {
       "type": "corp",
@@ -46,25 +66,53 @@
       "type": "corp",
       "img": "/images/portfolio/galamedica/img.webp",
       "thumb": "/images/portfolio/galamedica/thumb.webp",
-      "link": "https://galamedica.ru/"
+      "link": "https://galamedica.ru/",
+      "featured": true,
+      "title": "Галамедика",
+      "stack": "1С-Битрикс, Aspro",
+      "role": {
+        "ru": "медицинская клиника: вёрстка и интеграция",
+        "en": "medical clinic: front-end and Bitrix integration"
+      }
     },
     {
       "type": "corp",
       "img": "/images/portfolio/lasik/img.webp",
       "thumb": "/images/portfolio/lasik/thumb.webp",
-      "link": "https://lasik.ru/"
+      "link": "https://lasik.ru/",
+      "featured": true,
+      "title": "Lasik.ru",
+      "stack": "1С-Битрикс, Aspro",
+      "role": {
+        "ru": "офтальмологическая клиника: вёрстка и интеграция",
+        "en": "eye clinic: front-end and Bitrix integration"
+      }
     },
     {
       "type": "corp",
       "img": "/images/portfolio/medvedev/img.webp",
       "thumb": "/images/portfolio/medvedev/thumb.webp",
-      "link": "https://medvedev.ru/"
+      "link": "https://medvedev.ru/",
+      "featured": true,
+      "title": "МЦОЗ",
+      "stack": "1С-Битрикс, Aspro",
+      "role": {
+        "ru": "многопрофильная клиника: вёрстка и интеграция",
+        "en": "multidisciplinary clinic: front-end and Bitrix integration"
+      }
     },
     {
       "type": "corp",
       "img": "/images/portfolio/santa-med/img.webp",
       "thumb": "/images/portfolio/santa-med/thumb.webp",
-      "link": "https://santa-med.ru/"
+      "link": "https://santa-med.ru/",
+      "featured": true,
+      "title": "Санта",
+      "stack": "1С-Битрикс, Aspro",
+      "role": {
+        "ru": "офтальмологическая клиника: вёрстка и интеграция",
+        "en": "eye clinic: front-end and Bitrix integration"
+      }
     },
     {
       "type": "shop",
@@ -88,7 +136,14 @@
       "type": "shop",
       "img": "/images/portfolio/zagalia/img.webp",
       "thumb": "/images/portfolio/zagalia/thumb.webp",
-      "link": "https://zagalia.ru/"
+      "link": "https://zagalia.ru/",
+      "featured": true,
+      "title": "Zagalia",
+      "stack": "1С-Битрикс, Aspro Max",
+      "role": {
+        "ru": "магазин нишевой парфюмерии: вёрстка и интеграция",
+        "en": "niche perfume store: front-end and Bitrix integration"
+      }
     },
     {
       "type": "shop",
@@ -100,13 +155,27 @@
       "type": "shop",
       "img": "/images/portfolio/sleep-point/img.webp",
       "thumb": "/images/portfolio/sleep-point/thumb.webp",
-      "link": "https://sleep-point.ru/"
+      "link": "https://sleep-point.ru/",
+      "featured": true,
+      "title": "Sleep Point",
+      "stack": "1С-Битрикс, Aspro Next",
+      "role": {
+        "ru": "магазин матрасов: вёрстка и интеграция",
+        "en": "mattress store: front-end and Bitrix integration"
+      }
     },
     {
       "type": "shop",
       "img": "/images/portfolio/spaziodecor/img.webp",
       "thumb": "/images/portfolio/spaziodecor/thumb.webp",
-      "link": "https://spaziodecor.ru/"
+      "link": "https://spaziodecor.ru/",
+      "featured": true,
+      "title": "Spazio",
+      "stack": "1С-Битрикс, Aspro Next",
+      "role": {
+        "ru": "магазин декора: вёрстка и интеграция",
+        "en": "home decor store: front-end and Bitrix integration"
+      }
     },
     {
       "type": "shop",
@@ -118,7 +187,14 @@
       "type": "shop",
       "img": "/images/portfolio/mellowcookies/img.webp",
       "thumb": "/images/portfolio/mellowcookies/thumb.webp",
-      "link": "https://mellowcookies.ru/"
+      "link": "https://mellowcookies.ru/",
+      "featured": true,
+      "title": "Mellow",
+      "stack": "1С-Битрикс, Aspro Allcorp3",
+      "role": {
+        "ru": "кондитерская: вёрстка и интеграция",
+        "en": "confectionery: front-end and Bitrix integration"
+      }
     },
     {
       "type": "corp",
@@ -166,7 +242,14 @@
       "type": "corp",
       "img": "/images/portfolio/sevco-wms/img.webp",
       "thumb": "/images/portfolio/sevco-wms/thumb.webp",
-      "link": "https://sevco-wms.ru/"
+      "link": "https://sevco-wms.ru/",
+      "featured": true,
+      "title": "SEVCO WMS",
+      "stack": "1С-Битрикс, Aspro",
+      "role": {
+        "ru": "сайт IT-продукта: вёрстка и интеграция",
+        "en": "IT product website: front-end and Bitrix integration"
+      }
     },
     {
       "type": "corp",
@@ -268,7 +351,14 @@
       "type": "corp",
       "img": "/images/portfolio/mzo-group/img.jpg",
       "thumb": "/images/portfolio/mzo-group/thumb.jpg",
-      "link": "https://mzo-group.ru/"
+      "link": "https://mzo-group.ru/",
+      "featured": true,
+      "title": "МЗО",
+      "stack": "1С-Битрикс, Aspro",
+      "role": {
+        "ru": "производитель опалубки: вёрстка и интеграция",
+        "en": "formwork manufacturer: front-end and Bitrix integration"
+      }
     },
     {
       "type": "corp",
@@ -292,7 +382,14 @@
       "type": "other",
       "img": "/images/portfolio/v-bekon/img.jpg",
       "thumb": "/images/portfolio/v-bekon/thumb.jpg",
-      "link": "https://v-bekon.ru/"
+      "link": "https://v-bekon.ru/",
+      "featured": true,
+      "title": "Воронежский бекон",
+      "stack": "1С-Битрикс",
+      "role": {
+        "ru": "производитель мяса: вёрстка и интеграция",
+        "en": "meat producer: front-end and Bitrix integration"
+      }
     },
     {
       "type": "corp",
@@ -344,9 +441,16 @@
     },
     {
       "type": "corp",
-      "img": "/images/portfolio/gorod-dorog-redesign/img.jpg",
-      "thumb": "/images/portfolio/gorod-dorog-redesign/thumb.jpg",
-      "link": "https://goroddorog-avto.ru/"
+      "img": "/images/portfolio/gorod-dorog-redesign/img.webp",
+      "thumb": "/images/portfolio/gorod-dorog-redesign/thumb.webp",
+      "link": "https://goroddorog-avto.ru/",
+      "featured": true,
+      "title": "Город дорог",
+      "stack": "1С-Битрикс",
+      "role": {
+        "ru": "сайт автошколы: разработка на Битриксе",
+        "en": "driving school website: 1C-Bitrix development"
+      }
     },
     {
       "type": "land",
@@ -364,7 +468,14 @@
       "type": "shop",
       "img": "/images/portfolio/olato/img.jpg",
       "thumb": "/images/portfolio/olato/thumb.jpg",
-      "link": "https://olato.ru/"
+      "link": "https://olato.ru/",
+      "featured": true,
+      "title": "Olato",
+      "stack": "1С-Битрикс, Aspro",
+      "role": {
+        "ru": "магазин сантехники: вёрстка и интеграция",
+        "en": "plumbing store: front-end and Bitrix integration"
+      }
     },
     {
       "type": "shop",
@@ -442,7 +553,14 @@
       "type": "corp",
       "img": "/images/portfolio/krasiris/img.jpg",
       "thumb": "/images/portfolio/krasiris/thumb.jpg",
-      "link": "https://krasiris.ru/"
+      "link": "https://krasiris.ru/",
+      "featured": true,
+      "title": "Ирис",
+      "stack": "1С-Битрикс",
+      "role": {
+        "ru": "глазной центр: вёрстка и интеграция",
+        "en": "eye center: front-end and Bitrix integration"
+      }
     },
     {
       "type": "shop",
@@ -508,7 +626,14 @@
       "type": "shop",
       "img": "/images/portfolio/formatg/img.jpg",
       "thumb": "/images/portfolio/formatg/thumb.jpg",
-      "link": "https://formatg.ru/"
+      "link": "https://formatg.ru/",
+      "featured": true,
+      "title": "Format G",
+      "stack": "1С-Битрикс",
+      "role": {
+        "ru": "магазин белья: вёрстка и интеграция",
+        "en": "lingerie store: front-end and Bitrix integration"
+      }
     },
     {
       "type": "land",
@@ -718,7 +843,14 @@
       "type": "shop",
       "img": "/images/portfolio/snegohod-buran/img.jpg",
       "thumb": "/images/portfolio/snegohod-buran/thumb.jpg",
-      "link": "https://snegohod-buran.ru/"
+      "link": "https://snegohod-buran.ru/",
+      "featured": true,
+      "title": "Снегоход Буран",
+      "stack": "1С-Битрикс, Aspro Max",
+      "role": {
+        "ru": "магазин запчастей: вёрстка и интеграция",
+        "en": "spare parts store: front-end and Bitrix integration"
+      }
     },
     {
       "type": "shop",
@@ -756,5 +888,25 @@
       "thumb": "/images/portfolio/loft-portfolio/thumb.jpg",
       "link": "https://ozimnadius.github.io/myPortfolio.io/"
     }
+  ],
+  "featuredOrder": [
+    "https://goroddorog-avto.ru/",
+    "https://zagalia.ru/",
+    "https://sleep-point.ru/",
+    "https://santekhaqua.ru/",
+    "https://spaziodecor.ru/",
+    "https://snegohod-buran.ru/",
+    "https://lasik.ru/",
+    "https://galamedica.ru/",
+    "https://medvedev.ru/",
+    "https://santa-med.ru/",
+    "https://krasiris.ru/",
+    "https://mzo-group.ru/",
+    "https://sevco-wms.ru/",
+    "https://olato.ru/",
+    "https://v-temnote.ru/",
+    "https://mellowcookies.ru/",
+    "https://formatg.ru/",
+    "https://v-bekon.ru/"
   ]
 }

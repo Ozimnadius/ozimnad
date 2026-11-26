@@ -45,6 +45,17 @@ if (html.ru && html.en) {
             expect(has(lang, `github.com/Ozimnadius/${repo}"`), `${lang}: нет ссылки на ${repo}`);
         }
     }
+
+    // Задача 4: избранные работы
+    for (const lang of ['ru', 'en']) {
+        const featured = (html[lang].match(/portfolio__item--featured/g) || []).length;
+        expect(featured === 18, `${lang}: избранных работ ${featured}, нужно 18`);
+        const captions = (html[lang].match(/class="portfolio__caption"/g) || []).length;
+        expect(captions === 18, `${lang}: подписей ${captions}, нужно 18 (только у избранных)`);
+        expect(!html[lang].includes('alt="lorem"'), `${lang}: остался alt="lorem"`);
+        expect(has(lang, 'href="https://santekhaqua.ru/"'), `${lang}: нет Santekhaqua`);
+    }
+    expect(has('ru', '>Магазины<'), 'RU: фильтр не переведён');
 }
 
 if (errors.length) {

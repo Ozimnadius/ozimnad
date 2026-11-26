@@ -1,42 +1,72 @@
 ---
-import items from '../data/portfolio.json';
+import data from '../data/portfolio.json';
+import { t, type Lang } from '../i18n';
+
+interface Props {
+    lang: Lang;
+}
+const { lang } = Astro.props;
+const d = t(lang);
+
+type Item = {
+    type: string;
+    img: string;
+    thumb: string;
+    link?: string;
+    featured?: boolean;
+    title?: string;
+    stack?: string;
+    role?: { ru: string; en: string };
+};
+const all = data.list as Item[];
+const order = data.featuredOrder as string[];
+const featured = order.map((link) => all.find((item) => item.featured && item.link === link)).filter(Boolean) as Item[];
+const rest = all.filter((item) => !featured.includes(item));
+const list = [...featured, ...rest];
+
+const domain = (link?: string) => link ? new URL(link).hostname.replace(/^www\./, '') : '';
+const altOf = (item: Item) => item.title || domain(item.link) || d.portfolio.title;
+const stackOf = (item: Item) => lang === 'en' ? (item.stack || '').replace('1С-Битрикс', '1C-Bitrix') : item.stack;
 ---
 <div class="portfolio">
     <div class="container">
-        <div class="portfolio__sub sub">My Featured Work</div>
-        <h2 class="portfolio__title title">Portfolio</h2>
+        <div class="portfolio__sub sub">{d.portfolio.sub}</div>
+        <h2 class="portfolio__title title">{d.portfolio.title}</h2>
         <div class="portfolio__filter">
             <div class="filter">
-                <div class="filter__title">Filters :</div>
+                <div class="filter__title">{d.portfolio.filterTitle}</div>
                 <div class="filter__list">
-                    <a class="filter__item active" href="#" data-type="all">All</a>
-                    <a class="filter__item" href="#" data-type="shop">E-shop</a>
-                    <a class="filter__item" href="#" data-type="corp">Corporate</a>
-                    <a class="filter__item" href="#" data-type="land">Landing</a>
-                    <a class="filter__item" href="#" data-type="other">Other</a>
+                    <a class="filter__item active" href="#" data-type="all">{d.portfolio.filters.all}</a>
+                    <a class="filter__item" href="#" data-type="shop">{d.portfolio.filters.shop}</a>
+                    <a class="filter__item" href="#" data-type="corp">{d.portfolio.filters.corp}</a>
+                    <a class="filter__item" href="#" data-type="land">{d.portfolio.filters.land}</a>
+                    <a class="filter__item" href="#" data-type="other">{d.portfolio.filters.other}</a>
                 </div>
             </div>
         </div>
         <div class="portfolio__swiper swiper-container">
             <div class="swiper-wrapper portfolio__grid">
                 {
-                    items.list.map((item) => (
-                            <div class="portfolio__item swiper-slide" data-type={item.type}>
+                    list.map((item) => (
+                            <div class:list={["portfolio__item swiper-slide", { "portfolio__item--featured": item.featured }]} data-type={item.type}>
                                 <div class="portfolio__img">
                                     <img class="potrfolio__img-img"
                                          src={item.thumb}
-                                         alt="lorem"
+                                         alt={altOf(item)}
                                          loading="lazy"
                                     >
                                 </div>
+                                {item.featured && (
+                                    <div class="portfolio__caption">
+                                        <span class="portfolio__caption-title">{item.title}</span>
+                                        <span class="portfolio__caption-role">{item.role?.[lang]}</span>
+                                        <span class="portfolio__caption-stack">{stackOf(item)}</span>
+                                    </div>
+                                )}
                                 <div class="portfolio__links">
-                                    <a class="portfolio__view portfolio__link" href={item.img} target="_blank">
-                                        View Project
-                                    </a>
+                                    <a class="portfolio__view portfolio__link" href={item.img} target="_blank">{d.portfolio.view}</a>
                                     {item.link && (
-                                        <a class="portfolio__link portfolio__go" href={item.link} target="_blank">
-                                            Go to project
-                                        </a>
+                                        <a class="portfolio__link portfolio__go" href={item.link} target="_blank">{d.portfolio.go}</a>
                                     )}
                                 </div>
                             </div>

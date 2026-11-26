@@ -117,6 +117,38 @@
     }
   }
 
+  &__caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 40px 15px 15px;
+    background: linear-gradient(to top, rgba(#142236, .92) 0%, rgba(#142236, .75) 60%, rgba(#142236, 0) 100%);
+    color: $bg;
+    pointer-events: none;
+
+    &-title {
+      font-family: Muli;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    &-role {
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    &-stack {
+      color: $btn;
+      font-size: 12px;
+      font-weight: 700;
+    }
+  }
+
   &__links {
     position: absolute;
     top: 0;
