@@ -57,6 +57,19 @@ if (html.ru && html.en) {
     }
     expect(has('ru', '>Магазины<'), 'RU: фильтр не переведён');
 
+    // Финальное ревью: подписи EN без кириллицы, полные адреса hreflang
+    const enTitles = [...html.en.matchAll(/class="portfolio__caption-title"[^>]*>([^<]*)</g)].map((m) => m[1]);
+    expect(enTitles.length === 18, `EN: названий избранных ${enTitles.length}, нужно 18`);
+    const cyr = enTitles.filter((s) => /[А-Яа-яЁё]/.test(s));
+    expect(cyr.length === 0, `EN: названия на кириллице: ${cyr.join(', ')}`);
+    for (const lang of ['ru', 'en']) {
+        expect(has(lang, 'hreflang="ru" href="https://ozimnad.netlify.app/"'), `${lang}: hreflang ru не полный`);
+        expect(has(lang, 'hreflang="en" href="https://ozimnad.netlify.app/en/"'), `${lang}: hreflang en не полный`);
+        expect(has(lang, 'hreflang="x-default" href="https://ozimnad.netlify.app/"'), `${lang}: нет x-default`);
+    }
+    expect(has('ru', 'rel="canonical" href="https://ozimnad.netlify.app/"'), 'RU: нет canonical');
+    expect(has('en', 'rel="canonical" href="https://ozimnad.netlify.app/en/"'), 'EN: нет canonical');
+
     // Кириллица в шрифтах (найдено при проверке в браузере)
     const css = readdirSync('dist/_astro').filter((f) => f.endsWith('.css')).map((f) => readFileSync(`dist/_astro/${f}`, 'utf8')).join('');
     for (const font of ['mulish-cyrillic-400', 'mulish-cyrillic-700', 'montserrat-cyrillic-400']) {

@@ -19,7 +19,10 @@
       "thumb": "/images/portfolio/v-temnote/thumb.webp",
       "link": "https://v-temnote.ru/",
       "featured": true,
-      "title": "В темноте?!",
+      "title": {
+        "ru": "В темноте?!",
+        "en": "In the Dark?!"
+      },
       "stack": "1С-Битрикс",
       "role": {
         "ru": "ресторан: вёрстка и интеграция",
@@ -68,7 +71,10 @@
       "thumb": "/images/portfolio/galamedica/thumb.webp",
       "link": "https://galamedica.ru/",
       "featured": true,
-      "title": "Галамедика",
+      "title": {
+        "ru": "Галамедика",
+        "en": "Galamedica"
+      },
       "stack": "1С-Битрикс, Aspro",
       "role": {
         "ru": "медицинская клиника: вёрстка и интеграция",
@@ -94,7 +100,10 @@
       "thumb": "/images/portfolio/medvedev/thumb.webp",
       "link": "https://medvedev.ru/",
       "featured": true,
-      "title": "МЦОЗ",
+      "title": {
+        "ru": "МЦОЗ",
+        "en": "MCOZ Clinic"
+      },
       "stack": "1С-Битрикс, Aspro",
       "role": {
         "ru": "многопрофильная клиника: вёрстка и интеграция",
@@ -107,7 +116,10 @@
       "thumb": "/images/portfolio/santa-med/thumb.webp",
       "link": "https://santa-med.ru/",
       "featured": true,
-      "title": "Санта",
+      "title": {
+        "ru": "Санта",
+        "en": "Santa Clinic"
+      },
       "stack": "1С-Битрикс, Aspro",
       "role": {
         "ru": "офтальмологическая клиника: вёрстка и интеграция",
@@ -353,7 +365,10 @@
       "thumb": "/images/portfolio/mzo-group/thumb.jpg",
       "link": "https://mzo-group.ru/",
       "featured": true,
-      "title": "МЗО",
+      "title": {
+        "ru": "МЗО",
+        "en": "MZO"
+      },
       "stack": "1С-Битрикс, Aspro",
       "role": {
         "ru": "производитель опалубки: вёрстка и интеграция",
@@ -384,7 +399,10 @@
       "thumb": "/images/portfolio/v-bekon/thumb.jpg",
       "link": "https://v-bekon.ru/",
       "featured": true,
-      "title": "Воронежский бекон",
+      "title": {
+        "ru": "Воронежский бекон",
+        "en": "Voronezh Bacon"
+      },
       "stack": "1С-Битрикс",
       "role": {
         "ru": "производитель мяса: вёрстка и интеграция",
@@ -445,7 +463,10 @@
       "thumb": "/images/portfolio/gorod-dorog-redesign/thumb.webp",
       "link": "https://goroddorog-avto.ru/",
       "featured": true,
-      "title": "Город дорог",
+      "title": {
+        "ru": "Город дорог",
+        "en": "Gorod Dorog"
+      },
       "stack": "1С-Битрикс",
       "role": {
         "ru": "сайт автошколы: разработка на Битриксе",
@@ -555,7 +576,10 @@
       "thumb": "/images/portfolio/krasiris/thumb.jpg",
       "link": "https://krasiris.ru/",
       "featured": true,
-      "title": "Ирис",
+      "title": {
+        "ru": "Ирис",
+        "en": "Iris Eye Center"
+      },
       "stack": "1С-Битрикс",
       "role": {
         "ru": "глазной центр: вёрстка и интеграция",
@@ -845,7 +869,10 @@
       "thumb": "/images/portfolio/snegohod-buran/thumb.jpg",
       "link": "https://snegohod-buran.ru/",
       "featured": true,
-      "title": "Снегоход Буран",
+      "title": {
+        "ru": "Снегоход Буран",
+        "en": "Buran Snowmobile"
+      },
       "stack": "1С-Битрикс, Aspro Max",
       "role": {
         "ru": "магазин запчастей: вёрстка и интеграция",

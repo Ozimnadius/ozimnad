@@ -14,7 +14,7 @@ type Item = {
     thumb: string;
     link?: string;
     featured?: boolean;
-    title?: string;
+    title?: string | { ru: string; en: string };
     stack?: string;
     role?: { ru: string; en: string };
 };
@@ -25,7 +25,8 @@ const rest = all.filter((item) => !featured.includes(item));
 const list = [...featured, ...rest];
 
 const domain = (link?: string) => link ? new URL(link).hostname.replace(/^www\./, '') : '';
-const altOf = (item: Item) => item.title || domain(item.link) || d.portfolio.title;
+const titleOf = (item: Item) => typeof item.title === 'string' ? item.title : item.title?.[lang];
+const altOf = (item: Item) => titleOf(item) || domain(item.link) || d.portfolio.title;
 const stackOf = (item: Item) => lang === 'en' ? (item.stack || '').replace('1С-Битрикс', '1C-Bitrix') : item.stack;
 ---
 <div class="portfolio">
@@ -58,7 +59,7 @@ const stackOf = (item: Item) => lang === 'en' ? (item.stack || '').replace('1С-
                                 </div>
                                 {item.featured && (
                                     <div class="portfolio__caption">
-                                        <span class="portfolio__caption-title">{item.title}</span>
+                                        <span class="portfolio__caption-title">{titleOf(item)}</span>
                                         <span class="portfolio__caption-role">{item.role?.[lang]}</span>
                                         <span class="portfolio__caption-stack">{stackOf(item)}</span>
                                     </div>
