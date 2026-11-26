@@ -1,0 +1,41 @@
+---
+import type { Lang } from "../i18n";
+
+interface Props {
+    lang: Lang;
+}
+const { lang } = Astro.props;
+const items: { code: Lang; label: string; href: string }[] = [
+    { code: 'ru', label: 'RU', href: '/' },
+    { code: 'en', label: 'EN', href: '/en/' },
+];
+---
+<div class="lang-switch">
+    {items.map((item) => (
+        <a class:list={['lang-switch__item', { active: item.code === lang }]}
+           href={item.href}
+           hreflang={item.code}
+           aria-current={item.code === lang ? 'page' : undefined}>{item.label}</a>
+    ))}
+</div>
+
+<style lang="scss">
+    .lang-switch {
+        display: flex;
+        gap: 8px;
+        margin-right: 20px;
+        font-weight: 700;
+
+        &__item {
+            color: inherit;
+            text-decoration: none;
+            opacity: .5;
+            transition: opacity .2s;
+
+            &:hover,
+            &.active {
+                opacity: 1;
+            }
+        }
+    }
+</style>
