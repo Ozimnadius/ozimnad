@@ -1,48 +1,31 @@
-# Astro Starter Kit: Basics
+# ozimnad.netlify.app — сайт-портфолио Михаила Серегина
+
+Одностраничный сайт на [Astro 5](https://astro.build): русская версия на `/`, английская на `/en/`. Публикуется на Netlify автоматически при пуше в ветку `main`.
+
+## Запуск
 
 ```sh
-npm create astro@latest -- --template basics
+npm install
+npm run dev      # локально: http://localhost:4321
+npm run check    # сборка + проверка обеих версий (scripts/check-build.mjs)
 ```
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/withastro/astro/tree/latest/examples/basics)
-[![Open with CodeSandbox](https://assets.codesandbox.io/github/button-edit-lime.svg)](https://codesandbox.io/p/sandbox/github/withastro/astro/tree/latest/examples/basics)
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/withastro/astro?devcontainer_path=.devcontainer/basics/devcontainer.json)
+## Где что лежит
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+| Что | Где |
+|---|---|
+| Тексты на русском и английском | `src/i18n/ru.json`, `src/i18n/en.json` |
+| Работы портфолио | `src/data/portfolio.json` (`featured`, `title`, `stack`, `role` — для избранных; порядок избранных — `featuredOrder`) |
+| Модули и инструменты | `src/data/modules.json` |
+| Технологии (слайдер) | `src/data/techs.json` |
+| Соцсети в шапке | `src/data/socials.json` (`langs` — на каких языках показывать) |
+| Разметка главной | `src/components/Home.astro` (страницы `src/pages/index.astro` и `src/pages/en/index.astro` только передают язык) |
+| Картинки | `public/images/` (пути всегда абсолютные: `/images/...`) |
+| Шрифты | `public/fonts/` (латиница — Muli и Montserrat, кириллица — Mulish и Montserrat из @fontsource, лицензия OFL) |
 
-![just-the-basics](https://github.com/withastro/astro/assets/2244813/a0a5533c-a856-4198-8470-2d67b1d7c554)
+## Как добавить работу в портфолио
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src/
-│   ├── layouts/
-│   │   └── Layout.astro
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+1. Положить `img.webp` (полный скриншот) и `thumb.webp` (ширина 400 px) в `public/images/portfolio/<папка>/`.
+2. Добавить запись в `src/data/portfolio.json`: `type` (`shop`, `corp`, `land`, `other`), `img`, `thumb`, `link`.
+3. Чтобы работа попала в избранные — добавить `featured: true`, `title`, `stack`, `role: { ru, en }` и её `link` в `featuredOrder`.
+4. Запустить `npm run check`.
