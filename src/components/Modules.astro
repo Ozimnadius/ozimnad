@@ -1,0 +1,25 @@
+---
+import items from '../data/modules.json';
+import { t, type Lang } from '../i18n';
+
+interface Props {
+    lang: Lang;
+}
+const { lang } = Astro.props;
+const d = t(lang);
+---
+<div class="modules">
+    <div class="container">
+        <div class="modules__sub sub">{d.modules.sub}</div>
+        <h2 class="modules__title title">{d.modules.title}</h2>
+        <div class="modules__grid">
+            {items.map((item) => (
+                <a class="modules__item" href={item.url} target="_blank" rel="noopener">
+                    <span class="modules__name">{item.name}</span>
+                    <span class="modules__desc">{item.desc[lang]}</span>
+                    <span class="modules__link">GitHub →</span>
+                </a>
+            ))}
+        </div>
+    </div>
+</div>

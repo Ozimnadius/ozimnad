@@ -1,0 +1,26 @@
+[
+  {
+    "name": "webcomp.forms",
+    "url": "https://github.com/Ozimnadius/webcomp.forms",
+    "desc": {
+      "ru": "Модуль 1С-Битрикс: формы на инфоблоках — конструктор полей, почтовые события, валидация, антибот.",
+      "en": "1C-Bitrix module: infoblock-based forms with a field builder, mail events, validation and anti-bot."
+    }
+  },
+  {
+    "name": "webcomp.releasebuilder",
+    "url": "https://github.com/Ozimnadius/webcomp.releasebuilder",
+    "desc": {
+      "ru": "Модуль 1С-Битрикс для сборки обновлений вендорных модулей и решений Маркетплейса в zip.",
+      "en": "1C-Bitrix module that packages updates of vendor modules and Marketplace solutions into a zip."
+    }
+  },
+  {
+    "name": "claude-kit",
+    "url": "https://github.com/Ozimnadius/claude-kit",
+    "desc": {
+      "ru": "Инструменты для работы над сайтами на Битриксе: журнал, выкладка по SSH, сверка доработок с обновлениями решений.",
+      "en": "Tooling for Bitrix website work: change log, SSH deployment, checking customizations against solution updates."
+    }
+  }
+]

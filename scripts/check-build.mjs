@@ -37,6 +37,14 @@ if (html.ru && html.en) {
     expect(has('ru', 'kwork.ru/user/mikhail-seregin'), 'RU: нет ссылки на Kwork');
     expect(has('en', 'ozimnad.claude@gmail.com'), 'EN: нет почты Gmail');
     expect(has('en', 't.me/ozimnadius'), 'EN: нет Telegram');
+
+    // Задача 3: модули
+    for (const lang of ['ru', 'en']) {
+        expect(has(lang, 'id="modules"'), `${lang}: нет блока модулей`);
+        for (const repo of ['webcomp.forms', 'webcomp.releasebuilder', 'claude-kit']) {
+            expect(has(lang, `github.com/Ozimnadius/${repo}"`), `${lang}: нет ссылки на ${repo}`);
+        }
+    }
 }
 
 if (errors.length) {

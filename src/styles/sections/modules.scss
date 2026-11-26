@@ -1,0 +1,57 @@
+.modules {
+  padding: 120px 0 0;
+
+  @media (max-width: 991.98px) {
+    padding: 60px 0 0;
+  }
+
+  &__title {
+    margin-bottom: 50px;
+    @media (max-width: 991.98px) {
+      margin-bottom: 30px;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    @media (max-width: 991.98px) {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 30px;
+    border: 1px solid #e5e5e5;
+    color: $text;
+    text-decoration: none;
+    transition: .4s;
+
+    &:hover {
+      border-color: $btn;
+      box-shadow: 0 10px 30px rgba(20, 34, 54, .08);
+    }
+  }
+
+  &__name {
+    color: $title;
+    font-family: Muli;
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  &__desc {
+    flex-grow: 1;
+    line-height: 1.6;
+  }
+
+  &__link {
+    color: $btn;
+    font-weight: 700;
+  }
+}

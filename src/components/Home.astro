@@ -2,6 +2,7 @@
 import Services from "./Services.astro";
 import Techs from "./Techs.astro";
 import Portfolio from "./Portfolio.astro";
+import Modules from "./Modules.astro";
 import { t, type Lang } from "../i18n";
 
 interface Props {
@@ -62,6 +63,9 @@ const d = t(lang);
         </section>
         <section class="index__services" id="services">
             <Services lang={lang}/>
+        </section>
+        <section class="index__modules" id="modules">
+            <Modules lang={lang}/>
         </section>
         <section class="index__techs">
             <Techs lang={lang}/>
