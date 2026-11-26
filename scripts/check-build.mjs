@@ -1,5 +1,5 @@
 // Проверка собранного сайта: node scripts/check-build.mjs (после astro build)
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 
 const files = { ru: 'dist/index.html', en: 'dist/en/index.html' };
 const errors = [];
@@ -27,7 +27,7 @@ if (html.ru && html.en) {
     }
 
     // Задача 2: тексты и контакты
-    expect(has('ru', 'Разработчик 1С-Битрикс'), 'RU: нет «Разработчик 1С-Битрикс»');
+    expect(/Разработчик 1С[-‑]Битрикс/.test(html.ru), 'RU: нет «Разработчик 1С-Битрикс»');
     expect(/PHP (&amp;|&) 1C-Bitrix developer/.test(html.en), 'EN: нет «PHP & 1C-Bitrix developer»');
     for (const lang of ['ru', 'en']) {
         expect(!/don(&#39;|')t\s+like\s+backend/i.test(html[lang]), `${lang}: осталась фраза про бэкенд`);
@@ -56,6 +56,12 @@ if (html.ru && html.en) {
         expect(has(lang, 'href="https://santekhaqua.ru/"'), `${lang}: нет Santekhaqua`);
     }
     expect(has('ru', '>Магазины<'), 'RU: фильтр не переведён');
+
+    // Кириллица в шрифтах (найдено при проверке в браузере)
+    const css = readdirSync('dist/_astro').filter((f) => f.endsWith('.css')).map((f) => readFileSync(`dist/_astro/${f}`, 'utf8')).join('');
+    for (const font of ['mulish-cyrillic-400', 'mulish-cyrillic-700', 'montserrat-cyrillic-400']) {
+        expect(css.includes(font), `нет кириллического шрифта ${font}`);
+    }
 }
 
 if (errors.length) {

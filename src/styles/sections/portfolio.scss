@@ -147,6 +147,23 @@
       font-size: 12px;
       font-weight: 700;
     }
+
+    @media (max-width: 767.98px) {
+      padding: 25px 8px 8px;
+      gap: 2px;
+
+      &-title {
+        font-size: 14px;
+      }
+
+      &-role {
+        display: none;
+      }
+
+      &-stack {
+        font-size: 10px;
+      }
+    }
   }
 
   &__links {
