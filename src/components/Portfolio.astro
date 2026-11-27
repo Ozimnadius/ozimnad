@@ -12,21 +12,27 @@ type Item = {
     type: string;
     img: string;
     thumb: string;
+    imgEn?: string;
+    thumbEn?: string;
     link?: string;
+    id?: string;
     featured?: boolean;
     title?: string | { ru: string; en: string };
     stack?: string;
     role?: { ru: string; en: string };
 };
 const all = data.list as Item[];
+// В featuredOrder — адрес сайта (link), а для работ без публичного адреса — id
 const order = data.featuredOrder as string[];
-const featured = order.map((link) => all.find((item) => item.featured && item.link === link)).filter(Boolean) as Item[];
+const featured = order.map((key) => all.find((item) => item.featured && (item.link || item.id) === key)).filter(Boolean) as Item[];
 const rest = all.filter((item) => !featured.includes(item));
 const list = [...featured, ...rest];
 
 const domain = (link?: string) => link ? new URL(link).hostname.replace(/^www\./, '') : '';
 const titleOf = (item: Item) => typeof item.title === 'string' ? item.title : item.title?.[lang];
 const altOf = (item: Item) => titleOf(item) || domain(item.link) || d.portfolio.title;
+const imgOf = (item: Item) => (lang === 'en' && item.imgEn) || item.img;
+const thumbOf = (item: Item) => (lang === 'en' && item.thumbEn) || item.thumb;
 const stackOf = (item: Item) => lang === 'en' ? (item.stack || '').replace('1С-Битрикс', '1C-Bitrix') : item.stack;
 ---
 <div class="portfolio">
@@ -52,7 +58,7 @@ const stackOf = (item: Item) => lang === 'en' ? (item.stack || '').replace('1С-
                             <div class:list={["portfolio__item swiper-slide", { "portfolio__item--featured": item.featured }]} data-type={item.type}>
                                 <div class="portfolio__img">
                                     <img class="potrfolio__img-img"
-                                         src={item.thumb}
+                                         src={thumbOf(item)}
                                          alt={altOf(item)}
                                          loading="lazy"
                                     >
@@ -65,7 +71,7 @@ const stackOf = (item: Item) => lang === 'en' ? (item.stack || '').replace('1С-
                                     </div>
                                 )}
                                 <div class="portfolio__links">
-                                    <a class="portfolio__view portfolio__link" href={item.img} target="_blank">{d.portfolio.view}</a>
+                                    <a class="portfolio__view portfolio__link" href={imgOf(item)} target="_blank">{d.portfolio.view}</a>
                                     {item.link && (
                                         <a class="portfolio__link portfolio__go" href={item.link} target="_blank">{d.portfolio.go}</a>
                                     )}

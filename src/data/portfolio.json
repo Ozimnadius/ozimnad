@@ -130,7 +130,14 @@
       "type": "shop",
       "img": "/images/portfolio/mistercrab/img.webp",
       "thumb": "/images/portfolio/mistercrab/thumb.webp",
-      "link": "https://mistercrab.ru/"
+      "link": "https://mistercrab.ru/",
+      "featured": true,
+      "title": "Mr. Crab",
+      "stack": "OpenCart / ocStore",
+      "role": {
+        "ru": "магазин морепродуктов: доработки и поддержка",
+        "en": "seafood store: improvements and support"
+      }
     },
     {
       "type": "shop",
@@ -273,7 +280,32 @@
       "type": "corp",
       "img": "/images/portfolio/starexservice/img.webp",
       "thumb": "/images/portfolio/starexservice/thumb.webp",
-      "link": "https://starexservice.ru/"
+      "link": "https://starexservice.ru/",
+      "featured": true,
+      "title": "Starex Service",
+      "stack": "MODX",
+      "role": {
+        "ru": "автосервис: доработки и поддержка",
+        "en": "car service: improvements and support"
+      }
+    },
+    {
+      "type": "other",
+      "id": "pult",
+      "img": "/images/portfolio/pult/img.webp",
+      "thumb": "/images/portfolio/pult/thumb.webp",
+      "imgEn": "/images/portfolio/pult/img-en.webp",
+      "thumbEn": "/images/portfolio/pult/thumb-en.webp",
+      "featured": true,
+      "title": {
+        "ru": "Пульт",
+        "en": "Pult"
+      },
+      "stack": "Laravel 13, Filament 5",
+      "role": {
+        "ru": "сервис ответов на отзывы Яндекс Маркета: разработка с нуля",
+        "en": "Yandex Market review-reply service: built from scratch"
+      }
     },
     {
       "type": "land",
@@ -923,6 +955,9 @@
     "https://santekhaqua.ru/",
     "https://spaziodecor.ru/",
     "https://snegohod-buran.ru/",
+    "https://mistercrab.ru/",
+    "https://starexservice.ru/",
+    "pult",
     "https://lasik.ru/",
     "https://galamedica.ru/",
     "https://medvedev.ru/",

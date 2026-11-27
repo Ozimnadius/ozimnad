@@ -28,4 +28,6 @@ npm run check    # сборка + проверка обеих версий (scri
 1. Положить `img.webp` (полный скриншот) и `thumb.webp` (ширина 400 px) в `public/images/portfolio/<папка>/`.
 2. Добавить запись в `src/data/portfolio.json`: `type` (`shop`, `corp`, `land`, `other`), `img`, `thumb`, `link`.
 3. Чтобы работа попала в избранные — добавить `featured: true`, `title`, `stack`, `role: { ru, en }` и её `link` в `featuredOrder`.
+   - Работа без публичного адреса (например, закрытый проект) — вместо `link` задать `id` и его же вписать в `featuredOrder`; кнопки «На сайт» у неё не будет.
+   - Если картинка с текстом и нужна английская версия — добавить `imgEn` и `thumbEn`, на `/en/` покажутся они.
 4. Запустить `npm run check`.

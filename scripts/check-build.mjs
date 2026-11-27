@@ -3,6 +3,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 
 const files = { ru: 'dist/index.html', en: 'dist/en/index.html' };
 const errors = [];
+const FEATURED = 21; // избранных работ: 18 на Битриксе + OpenCart, MODX, Laravel
 const html = {};
 
 for (const [lang, file] of Object.entries(files)) {
@@ -27,8 +28,13 @@ if (html.ru && html.en) {
     }
 
     // Задача 2: тексты и контакты
-    expect(/Разработчик 1С[-‑]Битрикс/.test(html.ru), 'RU: нет «Разработчик 1С-Битрикс»');
-    expect(/PHP (&amp;|&) 1C-Bitrix developer/.test(html.en), 'EN: нет «PHP & 1C-Bitrix developer»');
+    // Позиционирование: PHP-разработчик, Битрикс первым, затем другие CMS и Laravel
+    expect(/PHP-разработчик: 1С[-‑]Битрикс, WordPress, OpenCart, MODX, Laravel/.test(html.ru), 'RU: нет позиционирования «PHP-разработчик: 1С-Битрикс, WordPress, OpenCart, MODX, Laravel»');
+    expect(has('en', 'PHP developer: 1C-Bitrix, WordPress, OpenCart, MODX, Laravel'), 'EN: нет позиционирования «PHP developer: 1C-Bitrix, …»');
+    expect(has('ru', 'Aspro') && has('en', 'Aspro'), 'нет упоминания Aspro');
+    for (const lang of ['ru', 'en']) {
+        expect(/обмен с 1С|1C data exchange/.test(html[lang]), `${lang}: нет обмена с 1С`);
+    }
     for (const lang of ['ru', 'en']) {
         expect(!/don(&#39;|')t\s+like\s+backend/i.test(html[lang]), `${lang}: осталась фраза про бэкенд`);
     }
@@ -49,17 +55,23 @@ if (html.ru && html.en) {
     // Задача 4: избранные работы
     for (const lang of ['ru', 'en']) {
         const featured = (html[lang].match(/portfolio__item--featured/g) || []).length;
-        expect(featured === 18, `${lang}: избранных работ ${featured}, нужно 18`);
+        expect(featured === FEATURED, `${lang}: избранных работ ${featured}, нужно ${FEATURED}`);
         const captions = (html[lang].match(/class="portfolio__caption"/g) || []).length;
-        expect(captions === 18, `${lang}: подписей ${captions}, нужно 18 (только у избранных)`);
+        expect(captions === FEATURED, `${lang}: подписей ${captions}, нужно ${FEATURED} (только у избранных)`);
         expect(!html[lang].includes('alt="lorem"'), `${lang}: остался alt="lorem"`);
         expect(has(lang, 'href="https://santekhaqua.ru/"'), `${lang}: нет Santekhaqua`);
+        // Кейсы на других CMS и Laravel
+        expect(has(lang, 'OpenCart / ocStore') && has(lang, 'href="https://mistercrab.ru/"'), `${lang}: нет кейса Mr. Crab (OpenCart)`);
+        expect(/portfolio__caption-stack[^>]*>MODX</.test(html[lang]) && has(lang, 'href="https://starexservice.ru/"'), `${lang}: нет кейса Starex Service (MODX)`);
+        expect(has(lang, 'Laravel 13, Filament 5'), `${lang}: нет Laravel-кейса`);
+        expect(!/github\.com\/Ozimnadius\/pult/i.test(html[lang]), `${lang}: ссылка на закрытый репозиторий pult`);
     }
+    expect(has('ru', '/images/portfolio/pult/thumb.webp') && has('en', '/images/portfolio/pult/thumb-en.webp'), 'обложки Laravel-кейса не по языкам');
     expect(has('ru', '>Магазины<'), 'RU: фильтр не переведён');
 
     // Финальное ревью: подписи EN без кириллицы, полные адреса hreflang
     const enTitles = [...html.en.matchAll(/class="portfolio__caption-title"[^>]*>([^<]*)</g)].map((m) => m[1]);
-    expect(enTitles.length === 18, `EN: названий избранных ${enTitles.length}, нужно 18`);
+    expect(enTitles.length === FEATURED, `EN: названий избранных ${enTitles.length}, нужно ${FEATURED}`);
     const cyr = enTitles.filter((s) => /[А-Яа-яЁё]/.test(s));
     expect(cyr.length === 0, `EN: названия на кириллице: ${cyr.join(', ')}`);
     for (const lang of ['ru', 'en']) {

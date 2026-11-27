@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Mike Seregin — PHP & 1C-Bitrix developer",
-    "description": "PHP and 1C-Bitrix websites, custom development, WordPress and API integrations. Around 50 Bitrix projects in the portfolio."
+    "title": "Mike Seregin — PHP developer: 1C-Bitrix, WordPress, OpenCart, MODX, Laravel",
+    "description": "Main focus: 1C-Bitrix websites and Aspro ready-made solutions, around 50 projects. Also WordPress, OpenCart, MODX, Laravel, custom PHP, API integrations and 1C data exchange."
   },
   "nav": {
     "about": "About me",
@@ -14,18 +14,18 @@
     "quote": "Portfolio",
     "hello": "Hi!",
     "name": "I am Mike Seregin",
-    "title": "PHP & 1C-Bitrix developer",
-    "text": "Websites, custom development, WordPress and API integrations. Pixel-accurate front-end from Figma designs, too.",
+    "title": "PHP developer: 1C-Bitrix, WordPress, OpenCart, MODX, Laravel",
+    "text": "My main focus is 1C-Bitrix: turnkey websites, custom development and Aspro ready-made solutions. I also improve WordPress, OpenCart, MODX and custom PHP sites, build Laravel services, API integrations and 1C data exchange.",
     "cta": "Message me",
     "ctaHref": "https://t.me/ozimnadius"
   },
   "about": {
     "sub": "Know about me",
     "title": "About me",
-    "lead": "I have been building websites since 2017 and working with 1C-Bitrix since 2020: around 50 Bitrix websites, including clinics, online stores and corporate sites.",
+    "lead": "I have been building websites since 2017. Since 2020 my main focus has been 1C-Bitrix: around 50 websites, more than 25 of them on Aspro ready-made solutions — clinics, online stores and corporate sites. I also work on other PHP projects: OpenCart stores, MODX and WordPress sites, Laravel services.",
     "items": [
       "I started with front-end, so Figma designs become clean, responsive code.",
-      "I write my own Bitrix modules and tools that speed up work on websites.",
+      "I write my own Bitrix modules, API integrations, 1C data exchange and Laravel services — for example, auto-replies to Yandex Market reviews.",
       "I used to drive subway trains and write 1C code — then I found the web and stayed."
     ],
     "cta": "Write to me",
@@ -34,12 +34,24 @@
   "skills": {
     "sub": "What I do best",
     "title": "Skills",
-    "desc": "Building and maintaining PHP websites — from front-end to integrations",
+    "desc": "PHP websites on 1C-Bitrix and other CMSs — from front-end to integrations",
     "items": [
-      { "name": "1C-Bitrix", "desc": "Turnkey Bitrix websites, custom components and templates, ready-made solutions configured without breaking updates." },
-      { "name": "PHP & integrations", "desc": "Custom modules, event handlers and agents, data exchange with CRMs, payment, delivery and other services via API." },
-      { "name": "Front-end", "desc": "Figma, BEM, SCSS, vanilla JavaScript. Responsive layouts integrated into Bitrix or WordPress." },
-      { "name": "Support & speed", "desc": "PHP and core upgrades, migration to a new host, performance tuning and bug fixing." }
+      {
+        "name": "1C-Bitrix & Aspro",
+        "desc": "My main focus: turnkey Bitrix websites, custom components and templates, Aspro ready-made solutions configured without breaking updates."
+      },
+      {
+        "name": "WordPress, OpenCart, MODX",
+        "desc": "Bug fixing and improvements, theme and template edits, forms and modules. Turnkey WordPress sites on a ready-made theme."
+      },
+      {
+        "name": "PHP, Laravel & integrations",
+        "desc": "Custom PHP sites and Laravel services, data exchange with 1C, CRMs, payment, delivery and marketplaces via API."
+      },
+      {
+        "name": "Front-end & support",
+        "desc": "Pixel-accurate layouts from Figma, PHP and core upgrades, migration to a new host, performance tuning."
+      }
     ],
     "text": "I work carefully: a backup before any change, price and deadline agreed upfront, a short report after delivery."
   },
@@ -51,7 +63,13 @@
     "sub": "My Featured Work",
     "title": "Portfolio",
     "filterTitle": "Filters:",
-    "filters": { "all": "All", "shop": "E-shop", "corp": "Corporate", "land": "Landing", "other": "Other" },
+    "filters": {
+      "all": "All",
+      "shop": "E-shop",
+      "corp": "Corporate",
+      "land": "Landing",
+      "other": "Other"
+    },
     "view": "View Project",
     "go": "Go to project"
   },
